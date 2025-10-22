@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agency Master Tracker v2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .font-inter { font-family: 'Inter', sans-serif; }
+      .font-roboto { font-family: 'Roboto', sans-serif; }
+      .font-lato { font-family: 'Lato', sans-serif; }
+      .font-montserrat { font-family: 'Montserrat', sans-serif; }
+      
+      .no-print {
+        display: block;
+      }
+      @media print {
+        .no-print {
+            display: none !important;
+        }
+        /* Hide everything by default */
+        body * {
+          visibility: hidden;
+        }
+
+        /* Make the printable area and its children visible */
+        .printable-area, .printable-area * {
+          visibility: visible;
+        }
+
+        /* Position the printable area at the top-left of the page, removing any layout constraints from parents */
+        .printable-area {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          padding: 0rem; 
+          margin: 0;
+          border: none !important;
+          box-shadow: none !important;
+        }
+
+        /* General print styling */
+        body {
+          background-color: white !important;
+          color: black !important;
+        }
+        .print-bg-white {
+            background-color: white !important;
+        }
+        .print-text-black {
+            color: black !important;
+        }
+        .print-border-gray {
+            border-color: #D1D5DB !important; /* gray-300 */
+        }
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-slate-900 text-slate-200">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

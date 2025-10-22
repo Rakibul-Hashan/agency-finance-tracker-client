@@ -1,0 +1,7 @@
+{
+  "name": "Agency Master Tracker",
+  "description": "A comprehensive CRUD application for agency financial tracking, featuring support for Bengali instructions, LocalStorage for data persistence, and functionalities for managing people, projects, payments, expenses, and generating reports.",
+  "requestFramePermissions": [
+    "allow-modals"
+  ]
+}
